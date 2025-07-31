@@ -4,6 +4,7 @@ import './App.css'
 import Header from './components/Header'
 import Home from './pages/Home'
 import About from './pages/About'
+import Form from './pages/Form'
 
 function App() {
 
@@ -14,6 +15,7 @@ function App() {
      <Navbar/>
      <Home/>
      <About/>
+     <Form/>
         
     </>
   )
