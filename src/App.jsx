@@ -5,6 +5,7 @@ import Header from './components/Header'
 import Home from './pages/Home'
 import About from './pages/About'
 import Form from './pages/Form'
+import Project from './pages/Project'
 
 function App() {
 
@@ -16,6 +17,7 @@ function App() {
      <Home/>
      <About/>
      <Form/>
+     <Project/>
         
     </>
   )

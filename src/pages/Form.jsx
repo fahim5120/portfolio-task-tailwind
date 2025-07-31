@@ -9,9 +9,10 @@ function Form() {
           
           {/* Name*/}
           <div>
-            <label className=" block text-gray-700 font-medium mb-1">Name</label>
+            <label for="name" className=" block text-gray-700 font-medium mb-1">Name</label>
             <input
               type="text"
+              id="name"
               placeholder="Your Name"
               className="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500"
             />
@@ -19,9 +20,10 @@ function Form() {
 
           {/* Email*/}
           <div>
-            <label className="block text-gray-700 font-medium mb-1">E-mail</label>
+            <label for="email" className="block text-gray-700 font-medium mb-1">E-mail</label>
             <input
               type="email"
+              id="email"
               placeholder="your@example.com"
               className="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500"
             />
@@ -29,18 +31,19 @@ function Form() {
 
           {/* Mobile*/}
           <div>
-            <label className="block text-gray-700 font-medium mb-1">Mobile</label>
+            <label for="mobile" className="block text-gray-700 font-medium mb-1">Mobile</label>
             <input
               type="tel"
-              
-              className="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+              id="mobile"
+             className="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500"
             />
           </div>
 
           {/* Message*/}
           <div>
-            <label className="block text-gray-700 font-medium mb-1">Message</label>
+            <label for="message" className="block text-gray-700 font-medium mb-1">Message</label>
             <textarea
+            id='message'
               rows="5"
               placeholder="Write your message..."
               className="w-full border border-gray-300 rounded-md px-4 py-2 resize-none focus:outline-none focus:ring-2 focus:ring-indigo-500"
