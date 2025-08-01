@@ -11,7 +11,6 @@ function Navbar() {
                 <li><a href="" className='hover:text-yellow-400'>About</a></li>
                 <li><a href="" className='hover:text-yellow-400'>Project</a></li>
                 <li><a href="" className='hover:text-yellow-400'>Skills</a></li>
-                <li><a href="" className='hover:text-yellow-400'>Testimonial</a></li>
                 <li><a href="" className='hover:text-yellow-400'>Contact</a></li>  
             </ul>
         </nav>

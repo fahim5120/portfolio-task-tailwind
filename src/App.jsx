@@ -7,6 +7,7 @@ import About from './pages/About'
 import Form from './pages/Form'
 import Project from './pages/Project'
 import Skills from './pages/Skills'
+import Footer from './components/Footer'
 
 function App() {
 
@@ -17,9 +18,10 @@ function App() {
      <Navbar/>
      <Home/>
      <About/>
+      <Project/>
+      <Skills/>
      <Form/>
-     <Project/>
-     <Skills/>
+     <Footer/>
         
     </>
   )
