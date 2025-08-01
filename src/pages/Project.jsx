@@ -17,7 +17,7 @@ function Project() {
         {
             slno: 3,
             projectName: "Portfolio Website",
-            projectImage: "https://www.figma.com/community/resource/e1a3a47d-a2d8-4fd9-8c91-c0d26b92c436/thumbnail",
+            projectImage: "https://cdn.prod.website-files.com/62c5836076839ad95e36215d/64fb2b64316862df3d2e099a_rcQYosTUaQ6hiJSAk7JphBXJCcZpPSAnq6u8U_3pnj0UVcHM5niGdGNBZ625bnZmRDTg4UQFOjd8tuczIfNSZ7JQeRBtnY4NHvGyGjRBe_DVE4QiDsVy9vcllRT7B1Ut7wx9CBDr945F26Um1hF4xM4.png",
             description: "Personal portfolio site to showcase skills and projects using React and Tailwind CSS."
         },
         {
@@ -59,7 +59,7 @@ function Project() {
     ];
 
     return (
-        <div className="max-w-6xl mx-auto px-4 py-10">
+        <div className="max-w-6xl mx-auto px-4 py-10" id='project'>
             <h2 className="text-3xl font-bold text-center mb-10">My Projects</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
                 {projects.map((project) => (

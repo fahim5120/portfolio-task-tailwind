@@ -49,7 +49,7 @@ function Skills() {
   return (
 
 
-<section className="bg-gray-100 py-16">
+<section className="bg-gray-100 py-16" id='skill'>
   <div className="max-w-6xl mx-auto px-4">
     <h2 className="text-4xl font-extrabold text-center text-gray-800 mb-12">
       My Skills

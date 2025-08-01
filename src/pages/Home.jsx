@@ -1,7 +1,7 @@
 import React from 'react'
 function Home() {
   return (
-    <div className="w-full min-h-screen bg-white flex items-center justify-center px-6 py-12">
+    <div className="w-full min-h-screen bg-white flex items-center justify-center px-6 py-12" id='home'>
       <div className="max-w-4xl w-full grid md:grid-cols-2 items-center gap-10">
      
         <div>

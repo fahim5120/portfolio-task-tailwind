@@ -6,7 +6,7 @@ import React from 'react'
 
 function About() {
   return (
-    <section>
+    <section id='about'>
       <div className="w-full min-h-screen bg-gray-50 px-6 py-12">
         <div className="max-w-6xl mx-auto space-y-12">
           <h1 className="text-4xl font-bold text-center text-gray-800 mb-8">
