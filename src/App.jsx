@@ -6,6 +6,7 @@ import Home from './pages/Home'
 import About from './pages/About'
 import Form from './pages/Form'
 import Project from './pages/Project'
+import Skills from './pages/Skills'
 
 function App() {
 
@@ -18,6 +19,7 @@ function App() {
      <About/>
      <Form/>
      <Project/>
+     <Skills/>
         
     </>
   )
